@@ -224,6 +224,7 @@ def _install_liboqs(
             str(build_dir),
             "-DBUILD_SHARED_LIBS=ON",
             "-DOQS_BUILD_ONLY_LIB=ON",
+            "-DOQS_ENABLE_KEM_CLASSIC_MCELIECE=ON",
             # Stateful signature algorithms:
             "-DOQS_ENABLE_SIG_STFL_LMS=ON",  # LMS family
             "-DOQS_ENABLE_SIG_STFL_XMSS=ON",  # XMSS family
